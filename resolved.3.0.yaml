@@ -673,6 +673,7 @@ paths:
                         example: 5000.99
             example:
               $ref: ./examples/cis_deductions_create/request.json
+        required: true
       responses:
         "200":
           description: Success
@@ -1081,6 +1082,7 @@ paths:
                         example: 5000.99
             example:
               $ref: ./examples/cis_deductions_amend/request.json
+        required: true
       responses:
         "204":
           description: Success (No Content)
